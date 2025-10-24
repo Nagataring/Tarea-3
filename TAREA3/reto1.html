@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reto 1 - Conversión</title>
+<link rel="stylesheet" href="css/estilos.css">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <header class="encabezado">
+    <h1>Reto 1 - Conversión</h1>
+    <p> Retos programados</p>
+    <div class="bot-hamb" role="button" aria-label="Abrir menú"><span></span></div>
+    <nav class="menu-list" aria-hidden="true">
+      <ol>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="reto1.html">Reto 1</a></li>
+<li><a href="reto2.html">Reto 2</a></li>
+<li><a href="reto3.html">Reto 3</a></li>
+<li><a href="reto4.html">Reto 4</a></li>
+<li><a href="reto5.html">Reto 5</a></li>
+<li><a href="reto6.html">Reto 6</a></li>
+<li><a href="reto7.html">Reto 7</a></li>
+<li><a href="reto8.html">Reto 8</a></li>
+<li><a href="reto9.html">Reto 9</a></li>
+<li><a href="reto10.html">Reto 10</a></li>
+      </ol>
+    </nav>
+  </header>
+  <main class="principal">
+    
+<h2 class="seccion-tit">Reto 1 - Conversión de moneda</h2>
+<p class="lead">Convierte entre dólares y colones usando un tipo de cambio ingresado por el usuario.</p>
+<label>Ingrese el monto:<input id="monto" type="number" placeholder="Ej: 100"></label>
+<label>Tipo de cambio (1 USD = ? CRC):<input id="tipoCambio" type="number" placeholder="Ej: 560.50"></label>
+<label>Seleccione la conversión:
+  <select id="direccion">
+    <option value="usd_crc">Dólares → Colones</option>
+    <option value="crc_usd">Colones → Dólares</option>
+  </select>
+</label>
+<div style="margin-top:10px;"><button class="btn" id="calcular1">Calcular</button></div>
+<p id="salida1" class="lead"></p>
+
+    <div style="margin-top:16px;"><button class="btn" onclick="irIndice()">Volver al índice</button></div>
+  </main>
+  <footer class="pie">
+    <p>UNIVERSIDAD / CENFOTEC  /  CALEB BARRANTES</p>
+  </footer>
+  <script src="js/principal.js"></script>
+  <script src="js/reto1.js"></script>
+</body>
+</html>

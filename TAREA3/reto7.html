@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reto 7 - Mapa interactivo</title>
+<link rel="stylesheet" href="css/estilos.css">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <header class="encabezado">
+    <h1>Reto 7  </h1>
+    <p>  Retos programados  </p>
+    <div class="bot-hamb" role="button" aria-label="Abrir menú"><span></span></div>
+    <nav class="menu-list" aria-hidden="true">
+      <ol>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="reto1.html">Reto 1</a></li>
+<li><a href="reto2.html">Reto 2</a></li>
+<li><a href="reto3.html">Reto 3</a></li>
+<li><a href="reto4.html">Reto 4</a></li>
+<li><a href="reto5.html">Reto 5</a></li>
+<li><a href="reto6.html">Reto 6</a></li>
+<li><a href="reto7.html">Reto 7</a></li>
+<li><a href="reto8.html">Reto 8</a></li>
+<li><a href="reto9.html">Reto 9</a></li>
+<li><a href="reto10.html">Reto 10</a></li>
+      </ol>
+    </nav>
+  </header>
+  <main class="principal">
+    
+<h2 class="seccion-tit">Reto 7 - Mapa de imagen interactivo</h2>
+<p class="lead">Haga clic en las zonas numeradas del mapa para ver la descripción</p>
+<img src="img/img1.jpg" usemap="#image-map">
+
+<map name="image-map">
+    <area target="_blank" alt="Mountain" title="Mountain" href="" coords="337,210,367" shape="circle">
+    <area target="_parent" alt="house" title="house" href="" coords="" shape="poly">
+</map>
+
+    <div style="margin-top:16px;"><button class="btn" onclick="irIndice()">Volver al índice</button></div>
+  </main>
+  <footer class="pie">
+    <p>UNIVERSIDAD / CENFOTEC  /  CALEB BARRANTES</p>
+  </footer>
+  <script src="js/principal.js"></script>
+  <script src="js/reto7.js"></script>
+</body>
+</html>
